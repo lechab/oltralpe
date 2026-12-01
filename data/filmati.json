@@ -1,6 +1,15 @@
 {
   "videos": [
     {
+      "title": "Tra finzione e realrà",
+      "url": "https://youtu.be/1ApQUru2Y1w",
+      "year": "2026",
+      "location": "Monghidoro",
+      "theme": "racconti",
+      "credit": "Paolo Ferretti",
+      "description": "Video creato su una canzone generata con l'AI come pure alcune immagini.\nSi parla dell'Alpe di Monghidoro"
+    },
+    {
       "title": "Ricordo dei tempi passati a Monghidoro",
       "url": "https://youtu.be/L8BirJZJDAY",
       "year": "2026",
