@@ -1,6 +1,25 @@
 {
   "albums": [
     {
+      "title": "Da Monghidoro a Piazza Maggiore: la magia dei Presepi!",
+      "event_type": "via_presepi",
+      "date": "2026-12-16",
+      "location": "Bologna",
+      "credit": "Oltralpe",
+      "description": "Da Monghidoro a Piazza Maggiore: la magia dei Presepi!   \nOggi - a cura di Michaela, Arnaldo, Marco ed Elisabetta- è stata allestita la vetrina di Extrabo, in Piazza Maggiore a Bologna, con uno dei presepi che fanno parte della bellissima Via dei Presepi che si snoda dal centro di Monghidoro fin sulla via dei Presepi, realizzata nell’ Alpe! \nUna vetrina speciale e prestigiosa, che diventa una splendida occasione per far conoscere e promuovere il nostro territorio, le sue tradizioni e la bellezza dei nostri paesaggi.\nLa Via dei Presepi, realizzata nel capoluogo, nelle Frazioni e lungo il sentiero incastonato nei boschi dell’ Alpe, è un percorso suggestivo che si snoda sino ad arrivare agli scorci incantevoli dell’Alpe di Monghidoro, dove presepi e natura si incontrano dando vita a un’esperienza davvero unica.\n Invitiamo tutti a venire a scoprirla, a percorrere questo itinerario immerso nella magia del Natale e nella bellezza del nostro Appennino.\nUn grazie a tutti i volontari/e all’Associazione Oltr’Alpe per l’impegno e la passione con cui ogni anno realizzano questa splendida iniziativa e all’ ufficio IAT e ad Extrabo per questa importante opportunità di promozione del nostro territorio.\nMonghidoro vi aspetta!",
+      "cover": "/images/uploads/WhatsApp Image 2026-12-16 at 15.06.26 (2).jpeg",
+      "photos": [
+        "/images/uploads/938795241_3017917978600613_6212391351983450121_n.jpg",
+        "/images/uploads/939598662_3695096270659052_5388134081940475163_n.jpg",
+        "/images/uploads/935938063_3695094370659242_4625123179918591920_n.jpg",
+        "/images/uploads/937291370_3017917571933987_2942358771533922320_n.jpg",
+        "/images/uploads/WhatsApp Image 2026-12-16 at 14.50.12 (2).jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-16 at 14.50.13.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-16 at 15.06.26 (1).jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-16 at 15.06.26 (2)-1.jpeg"
+      ]
+    },
+    {
       "title": "Foto del presepe nella grotta al Prè d'la Radeccia",
       "event_type": "via_presepi",
       "date": "2026-12-16",
@@ -13,7 +32,10 @@
         "/images/uploads/WhatsApp Image 2026-12-14 at 13.28.19 (1).jpeg",
         "/images/uploads/grotta.jpeg",
         "/images/uploads/WhatsApp Image 2026-12-14 at 13.28.19 (3).jpeg",
-        "/images/uploads/WhatsApp Image 2026-12-14 at 13.28.19.jpeg"
+        "/images/uploads/WhatsApp Image 2026-12-14 at 13.28.19.jpeg",
+        "/images/uploads/933370473_3017918365267241_6581969131422069631_n.jpg",
+        "/images/uploads/936826271_3695229007312445_3337992697177240184_n.jpg",
+        "/images/uploads/WhatsApp Image 2026-12-16 at 14.50.13.jpeg"
       ]
     },
     {
