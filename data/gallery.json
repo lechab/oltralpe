@@ -1,6 +1,22 @@
 {
   "albums": [
     {
+      "title": "Foto del presepe nella grotta al Prè d'la Radeccia",
+      "event_type": "via_presepi",
+      "date": "2026-12-16",
+      "location": "",
+      "credit": "Oltr'Alpe",
+      "description": "Foto del presepe nella grotta al Prè d'la Radeccia",
+      "cover": "/images/uploads/grotta.jpeg",
+      "photos": [
+        "/images/uploads/WhatsApp Image 2026-12-14 at 13.28.18.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-14 at 13.28.19 (1).jpeg",
+        "/images/uploads/grotta.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-14 at 13.28.19 (3).jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-14 at 13.28.19.jpeg"
+      ]
+    },
+    {
       "title": "Lanterne posizionate lungo la via dei presepi con all'interno dei piccoli presepi",
       "event_type": "via_presepi",
       "date": "2026-11-23",
