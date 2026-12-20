@@ -1,6 +1,35 @@
 {
   "albums": [
     {
+      "title": "Pranzo di Natale al Rifugio Fantorno",
+      "event_type": "culturale",
+      "date": "2026-12-19",
+      "location": "Rifugio Fantorno",
+      "credit": "Oltr'Alpe",
+      "description": "Camminata fino all'Alpe e pranzo di Natale al Rifugio Fantorno",
+      "cover": "/images/uploads/anteprima.jpeg",
+      "photos": [
+        "/images/uploads/WhatsApp Image 2026-12-19 at 20.58.51.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 09.01.56.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 09.48.34.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 10.03.55.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 10.06.48.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 10.07.29.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 10.07.50.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 20.58.50 (1).jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 20.55.13 (2).jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 14.43.02 (1).jpeg",
+        "/images/uploads/anteprima.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 14.43.02 (3).jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 14.43.02.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 21.02.58 (1).jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 21.02.58 (2).jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 21.02.58.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 21.02.59.jpeg",
+        "/images/uploads/WhatsApp Image 2026-12-19 at 21.04.11.jpeg"
+      ]
+    },
+    {
       "title": "Da Monghidoro a Piazza Maggiore: la magia dei Presepi!",
       "event_type": "via_presepi",
       "date": "2026-12-16",
