@@ -573,6 +573,20 @@
       "body": "Foto del pranzo di Natale al Rifugio Fantorno",
       "image": "/images/uploads/anteprima.jpeg",
       "video_url": ""
+    },
+    {
+      "title": "Video della camminata all'Alpe e pranzo di Natale al Rifugio Fantorno",
+      "date": "2026-12-19",
+      "type": "evento",
+      "data_camminata": "",
+      "annullato": false,
+      "partenza": "Fantorno",
+      "lunghezza": "",
+      "dislivello": "",
+      "tempo_percorso": "",
+      "body": "Camminata all'Alpe e pranzo di Natale al Rifugio Fantorno",
+      "image": "",
+      "video_url": "https://youtu.be/klilv6Y7gV0"
     }
   ]
 }
